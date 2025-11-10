@@ -1,0 +1,350 @@
+* {
+  margin: 0; padding: 0;
+}
+body {
+ background: url('images/bodybg.png');
+ background-repeat: repeat-x;
+ background-color: #000000;
+ font-family: arial, tahoma;
+ font-size: 11px;
+ color:  #FFFFFF;
+}
+.hide {
+display: none;
+}
+.lichtb {
+color: #a69a87;
+}
+ 
+#wrapper {
+width: 990px; margin: 0 auto;
+}
+#wrap_in {
+width: 978px; margin: 0 auto; background: url('images/bgwrapper.png') repeat-y;
+}
+
+#header {
+height: 147px; background:  url('images/header.png') no-repeat; position: relative;
+}
+ 
+h1.gamenaam {
+ position: absolute;
+ top: 105px;
+ left: 539px;
+ font-family: trebuchet ms, arial;
+ font-size: 24px;
+ color: #830000;
+ font-weight: normal;
+ background-image: none;
+}
+h2.slogan {
+position: absolute; top: 68px; left: 278px; font-family: trebuchet ms, arial; font-size: 12px; color: #830000; font-weight: normal;
+}
+h3.gamenaam {
+position: absolute; top: 39px; left: 278px; font-family: trebuchet ms, arial; font-size: 24px; color: #830000; font-weight: normal;
+}
+
+#menu {
+width: 978px; height: 40px; background: url('images/navbg.png') repeat-x;
+}
+#menu ul {
+margin: 0; padding: 0; margin-left: 23px; padding-left: -25px;
+}
+#menu li {
+list-style: none; display: inline; width: 120px; text-align: center; line-height: 38px; color: #916a2e; font-weight: none; font-family:  Tahoma; border-bottom:  1px solid #520608;
+}
+#menu li a {
+text-align: center;
+ width: 107px;
+ height: 40px;
+ background-image: url(images/menunormal.png);
+ background-repeat: no-repeat;
+ float: left;
+ display: block;
+ color: #FFFFFF;
+ text-decoration: none;
+ font-size: 12px;
+ font-weight: bold;
+}
+#menu li a:hover {
+  text-align: center; background-image: url(images/menuoverlay.png); width: 107px; height: 40px; color: #FFFFFF;
+background-repeat: no-repeat;
+}
+
+#content {
+width: 978px; overflow: hidden;
+}
+#content_wrap {
+width: 978px;
+}
+
+#links {
+ width: 172px;
+ float: left;
+ background-image: url(images/bgside.gif);
+}
+#midden {
+width: 634px; float: left; background-color: #392003;
+}
+#rechts {
+width: 172px; float: left; background-image: url(images/bgside.gif) repeat-y;
+}
+
+h3 {
+  padding-left: 10px; font-weight: bold; font-family: verdana, tahoma; color: #FFFFFF; font-size: 12px; line-height: 25px;; height: 25px;
+}
+h3.algemeen {
+background: url('images/menuheading.png') no-repeat;
+}
+h3.welkom {
+background: url('images/menuheading.png') no-repeat;
+}
+h3.inloggen {
+background: url('images/menuheading.png') no-repeat;
+}
+h3.linkpartners {
+background: url('images/menuheading.png') no-repeat;
+}
+h3.vipmenu {
+background: url('images/menuheading.png') no-repeat;
+}
+h3.casino {
+background: url('images/menuheading.png') no-repeat;
+}
+h3.persoonlijk {
+background: url('images/menuheading.png') no-repeat;
+}
+h3.criminaliteit {
+background: url('images/menuheading.png') no-repeat;
+}
+h3.omgeving {
+background: url('images/menuheading.png') no-repeat;
+}
+h3.statistieken {
+background: url('images/menuheading.png') no-repeat;
+}
+h3.moderator {
+background: url('images/menuheading.png') no-repeat;
+}
+h3.familie {
+background: url('images/menuheading.png') no-repeat;
+}
+h3.auto {
+background: url('images/menuheading.png') no-repeat;
+}
+h3.admin {
+background: url('images/menuheading.png') no-repeat;
+}
+.box {
+width: 150px; padding: 5px;
+}
+#links ul {
+margin: 0 0 0 0; padding: 0;
+}
+#links li {
+list-style: none; list-style-type: none;
+}
+#links li a {
+ background-image: url(images/ulbg.png);
+ width: 172px;
+ height: 18px;
+ font-family: arial, tahoma;
+ font-size: 11px;
+ line-height: 18px;
+ color: #FFF;
+ text-decoration: none;
+ display: block;
+ padding-top:  0px;
+ padding-right:  0px;
+ padding-bottom:  0px;
+ padding-left:  25px;
+ background-repeat: no-repeat;
+}
+#links li a:hover {
+font-weight: bold; font-size: 11px; color: #900d11; background-repeat: no-repeat;
+}
+
+#rechts ul {
+margin: 0 0 0 0; padding: 0;
+}
+#rechts li {
+list-style:  none; list-style-type:  none;
+}
+#rechts li a {
+ background-image: url(images/ulbg.png);
+ width: 172px;
+ height: 18px;
+ font-family: arial, tahoma;
+ font-size: 11px;
+ line-height: 18px;
+ color: #FFF;
+ text-decoration: none;
+ display: block;
+ padding-top:  0px;
+ padding-right:  0px;
+ padding-bottom:  0px;
+ padding-left:  25px;
+ background-repeat: no-repeat;
+}
+#rechts li a:hover {
+font-weight: bold; font-size: 11px; color: #900d11; background-repeat: no-repeat;
+}
+
+.content_block {
+width: 598px; margin: 0px auto 0px auto; background-color: #180000; position: relative; padding: 18px; color: #903433;
+}
+h4 {
+font-size: 18px; color: #7f7566; font-weight: normal; padding-left: 50px; border-bottom: 3px solid #d5cab9; margin: 0 0 7px; padding: 0 0 7px;
+}
+h1 {
+ text-align: left;
+ font-family:  Tahoma;
+ font-size: 14px;
+ color: #FFFFFF;
+ font-weight: bold;
+ width: 605px;
+ height: 32px;
+ background-image: url(images/heading.png);
+ background-position: left;
+ line-height: 30px;
+ padding-left:  40px;
+ background-repeat: no-repeat;
+}
+h2 {
+ text-align: left;
+ font-family:  Tahoma;
+ font-size: 14px;
+ color: #FFFFFF;
+ font-weight: bold;
+ width: 605px;
+ height: 32px;
+ background-image: url(images/heading.png);
+ background-position: left;
+ line-height: 30px;
+ padding-left:  40px;
+ background-repeat: no-repeat;
+}
+big {
+font-size: 12px; color: #ffffff; font-weight: normal;
+}
+p {
+font-size: 11px; text-align: justify; line-height: 18px; margin-bottom: 7px;
+}
+h5 {
+  font-size: 12px; color: #FFF; font-weight: normal; border-bottom: 3px solid #3a0000; margin: 0 0 4px; padding: 0 0 4px; font-weight: bold;
+}
+.berichtToe a {
+ display: block;
+ position: absolute;
+ color: #FFF;
+ text-decoration: underline;
+ font-weight: bold;
+ font-size: 11px;
+ left: 500px;
+ top:  20px;
+}
+.inputTekst {
+background-image: url(images/textfield.png); background-repeat: repeat-x; padding-top: 3px; border:  0px solid; font-size: 11px; color: #903433; padding-left: 3px; height: 15px; width: 147px; margin-left: 7px;
+}
+.loginform {
+width: 160px; margin-right:  auto; margin-left: auto; color: #FFF;
+}
+.login {
+width: 40px; height: 15px; border: 0px; background: url('images/loginbutton.png') no-repeat; margin-top: 5px; margin-left: 7px;
+}
+.loginopties {
+color: #903433; background-repeat:  repeat-x; background-position: top; width: 160px; margin: 5px auto; line-height: 16px; padding: 2px 0; font-size: 10px;
+}
+.loginopties a {
+color: #903433; font-weight: bold; text-decoration: underline;
+}
+.loginopties a:hover {
+text-decoration: none;
+}
+
+#footer {
+height: 34px; background: url('images/footer.png') no-repeat; position: relative;
+}
+#footer .tekst {
+ position: absolute;
+ width: 800px;
+ left: 101px;
+ top: 2px;
+ height: 34px;
+ text-align: center;
+ color: #FFF;
+ line-height: 30px;
+}
+
+a {
+color: #FFFFFF; text-decoration: underline;
+}
+a:hover {
+text-decoration: none;
+}
+td.tsub {
+font-family:  Tahoma; font-weight:  bold; font-size:  12px; color: #ffffff; background-image: url(images/newsheading.png); padding: 3px;
+}
+.licht, .tcell {
+background: #450101; padding-left: 3px; color: #FFFFFF;
+}
+.submit {
+background: #820000; height: 26px; padding: 2px 8px 2px 8px; color: #FFFFFF; font-weight: bold; font-family: arial, tahoma; font-size: 11px;
+}
+.submit2 {
+background: #820000; height: 26px; padding: 2px 8px 2px 8px; color: #FFFFFF; font-weight: bold; font-family: arial, tahoma; font-size: 11px;
+}
+.icon {
+text-align: center;
+}
+.input {
+background-image: url(images/textfield2.png); background-repeat: repeat-x; padding-top: 3px; border:  0px solid; font-size: 11px; color: #903433; padding-left: 3px; height: 15px; width: 147px; margin-left: 7px;
+}
+textarea.input {
+background-image: none; background: #3a0101;
+}
+.select {
+background-color:  #f0ebe0; border:  1px solid #c4c4c4; font-family:  Arial; font-size:  11px; color:  #8d8a87; font-weight:  lighter; margin-bottom:  2px; padding-bottom:  2px;
+}
+.textarea {
+width: 350px; height: 70px; background: #f0ebe0; border: 1px solid #beb7ab; font-size: 11px; color: #8d8a87; padding: 3px; margin: 3px 0; 
+}
+.message {
+width: 492px;
+}
+.belbox {
+background: #3A0101; padding: 5px;
+}
+.icon {
+margin: 3px;
+}
+td {
+padding: 3px;
+}
+
+ul.stats {
+  list-style-type:  decimal; margin:  0; padding:  0; 
+}
+#plaatje {
+  
+position: absolute; 
+z-index: 1000; 
+visibility: hidden; 
+}
+
+.forward{
+  
+ font-family: arial, tahoma; font-size: 11px; text-align: center; color: #2d2b28; background: url('http: //www.mijnmaffia.nl/game/images/forward.png') no-repeat;
+}
+
+.fb_connect {
+  position: relative;
+  top: 4px;
+  left: 6px;
+}
+
+#energy { top: 10px !important; }
+#energy .current { color: #fff !important; }
+#energy .energybar { background: #70011a !important; border: 1px solid #8d0020 !important; }
+#energy .energybar2 { background: #bf1717 !important; border: 1px solid #2e100c !important; }
+#energy .more { background: #350000 !important; border: 1px solid #8d0020 !important; color: #ddd !important; }
